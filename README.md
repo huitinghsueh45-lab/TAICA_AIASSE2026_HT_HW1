@@ -1,0 +1,2 @@
+# TAICA_AIASSE2026_HT_HW1
+2026生成式 AI 應用系統與工程_HW1
